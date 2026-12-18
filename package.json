@@ -1,0 +1,13 @@
+{
+  "name": "taller-claro-ia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node servidor.mjs",
+    "test": "node --test",
+    "matriz": "node evaluar.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
