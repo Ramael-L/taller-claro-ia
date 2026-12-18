@@ -14,3 +14,9 @@ La salida a una persona y el aviso de límites siguen siendo legibles sin usar u
 ## Prueba con otro equipo — pendiente de hacer
 
 Entrega la maqueta a otro equipo sin explicar la interfaz. Pídeles que envíen la consulta de TV simulada, encuentren la fuente y lleguen a la salida humana desde el error. Después registra fecha, observación literal, cambio aplicado y resultado de la segunda prueba. No se atribuyen comentarios ni correcciones a un equipo que aún no la ha probado.
+
+### Registro para completar después de la sesión
+
+| Fecha y equipo | Qué intentaron | Qué observaron | Qué cambié | Resultado de repetir la tarea |
+|---|---|---|---|---|
+| Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |

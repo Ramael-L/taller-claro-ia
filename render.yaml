@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: taller-claro-ia
+    runtime: node
+    plan: free
+    buildCommand: node --test
+    startCommand: node servidor.mjs
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: HOST
+        value: 0.0.0.0
+      - key: OPENROUTER_MODEL
+        value: google/gemini-2.5-flash-lite
+      - key: ENABLE_AI
+        value: "1"
+      - key: MAX_SOLICITUDES_IA
+        value: "20"
+      - key: OPENROUTER_API_KEY
+        sync: false

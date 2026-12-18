@@ -31,12 +31,12 @@ if(process.argv[1] && import.meta.url===new URL('file://'+process.argv[1]).href)
   if(!key)throw Error('Configura OPENROUTER_API_KEY localmente. No la subas.');
   const rows=[];
   for(const model of modelos)for(const [texto,esperado] of casos){
-    try{ const a=await consultar(texto,{model,key}); rows.push({model,texto,esperado,...a,ok:a.id===esperado}); }
-    catch(e){rows.push({model,texto,esperado,error:String(e.message),ok:null});}
+    try{ const a=await consultar(texto,{model,key}); rows.push({modeloSolicitado:model,texto,esperado,...a,ok:a.id===esperado}); }
+    catch(e){rows.push({modeloSolicitado:model,texto,esperado,error:String(e.message),ok:null});}
   }
   await writeFile('resultados-live.json',JSON.stringify({fecha:new Date().toISOString(),rows},null,2)+'\n');
   console.table(modelos.map(model=>{
-    const data=rows.filter(r=>r.model===model), hits=data.filter(r=>r.ok!==null);
+    const data=rows.filter(r=>r.modeloSolicitado===model), hits=data.filter(r=>r.ok!==null);
     const times=hits.map(r=>r.ms).sort((a,b)=>a-b);
     return {model,correctos:hits.filter(r=>r.ok).length,medidos:hits.length,total:casos.length,latenciaMedianaMs:times.length?(times[Math.floor((times.length-1)/2)]+times[Math.floor(times.length/2)])/2:null,
       costoUSD:hits.length&&hits.every(r=>typeof r.cost==='number')?hits.reduce((a,r)=>a+r.cost,0):null};

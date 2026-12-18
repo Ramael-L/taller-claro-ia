@@ -2,7 +2,7 @@ import {clasificar,ocultar,respuesta} from './guia.mjs';
 const $=s=>document.querySelector(s);
 const chat=$('#chat'), input=$('#pregunta'), modo=$('#modo'), button=$('#enviar');
 let epoch=0, busy=false, remoto=false;
-const ping=await fetch('./api/estado',{signal:AbortSignal.timeout(2500)}).then(r=>r.ok?r.json():null).catch(()=>null);
+const ping=location.hostname.endsWith('.github.io')?null:await fetch('./api/estado',{signal:AbortSignal.timeout(2500)}).then(r=>r.ok?r.json():null).catch(()=>null);
 remoto=ping?.enabled===true;
 if(remoto)modo.textContent='IA habilitada · solo se envían categorías sin datos personales';
 function item(content,who) {
