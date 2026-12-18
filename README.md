@@ -2,6 +2,8 @@
 
 Asistente de recepción para un taller de electrónica. Ayuda a describir síntomas y a preparar una visita. No diagnostica, no agenda y no inventa precios, horarios ni garantías. Proyecto nuevo; los casos del taller son ficticios.
 
+**[Demo pública en GitHub Pages](https://ramael-l.github.io/taller-claro-ia/)** · modo local, sin conexión activa a OpenRouter. También se puede abrir la [maqueta pública](https://ramael-l.github.io/taller-claro-ia/maqueta.html).
+
 ## Cómo probarlo
 
 Con Node.js 22 o posterior, desde la raíz:
