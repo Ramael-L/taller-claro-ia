@@ -26,14 +26,15 @@ test('las seis consultas de evaluación tienen la etiqueta de referencia',()=>{
 });
 test('el modelo usa solo una frase fija; autentica en servidor y exige ZDR',async()=>{
  let request;
- const out=await validarCategoria('televisor',{key:'fake-test-key',model:'test/model',
-   fetcher:async(url,opts)=>{request={url,body:JSON.parse(opts.body),headers:opts.headers};return Response.json({model:'test/model',choices:[{message:{content:'televisor'}}]});}});
+ const out=await validarCategoria('televisor',{key:'fake-test-key',model:'liquid/lfm-3-1.7b:free',
+   fetcher:async(url,opts)=>{request={url,body:JSON.parse(opts.body),headers:opts.headers};return Response.json({model:'liquid/lfm-3-1.7b:free',choices:[{message:{content:'televisor'}}]});}});
  assert.equal(out.mode,'openrouter');
  assert.equal(request.body.messages[1].content,'Mi televisor tiene sonido, pero no muestra imagen.');
  assert.equal(request.body.provider.zdr,true);
+ assert.deepEqual(request.body.provider.max_price,{prompt:0,completion:0,request:0});
 });
 test('no acepta texto, categorías diferentes ni caídas del proveedor',async()=>{
- const opts={key:'fake',model:'test/model',fetcher:async()=>Response.json({model:'x',choices:[{message:{content:'Abre el equipo y toca los cables'}}]})};
+ const opts={key:'fake',model:'liquid/lfm-3-1.7b:free',fetcher:async()=>Response.json({model:'x',choices:[{message:{content:'Abre el equipo y toca los cables'}}]})};
  await assert.rejects(validarCategoria('televisor',opts)); await assert.rejects(validarCategoria('seguridad',opts));
  await assert.rejects(validarCategoria('televisor',{...opts,fetcher:async()=>new Response('',{status:429})}));
 });

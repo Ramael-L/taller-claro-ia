@@ -1,0 +1,18 @@
+{
+  "name": "taller-claro-ia",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-18",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./docs",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*",
+      "/healthz"
+    ]
+  },
+  "vars": {
+    "ENABLE_AI": "1",
+    "OPENROUTER_MODEL": "google/gemma-4-26b-a4b-it:free"
+  }
+}

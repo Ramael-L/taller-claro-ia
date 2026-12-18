@@ -1,6 +1,6 @@
-import {consultar} from './openrouter.mjs';
+import {consultar,modelosGratis} from './openrouter.mjs';
 import {writeFile} from 'node:fs/promises';
-export const modelos=['openai/gpt-4.1-mini','google/gemini-2.5-flash-lite','openai/gpt-oss-120b'];
+export const modelos=modelosGratis;
 export const casos=[
  ['¿Qué documentos debería llevar para una revisión?', 'recepcion'],
  ['TV con sonido pero pantalla negra', 'televisor'],

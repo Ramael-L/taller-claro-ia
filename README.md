@@ -18,7 +18,7 @@ Abre http://127.0.0.1:3100. No requiere instalar paquetes. Usa los botones de ej
 | Semana 1 · Maqueta HTML/CSS y flujo | [Maqueta](docs/maqueta.html) y [flujo/prueba con pares](evidencias/01-maqueta.md) | Maqueta funcional; prueba con otro equipo pendiente |
 | Semana 2 · Privacidad, sesgo y alto impacto | [Decisiones y pruebas](evidencias/02-uso-responsable.md) | Reglas implementadas y verificables |
 | Semana 3 · Calidad, costo, privacidad y latencia | [Comparación](evidencias/03-modelos.md) y [matriz ejecutable](evaluar.mjs) | Comparación diseñada y sensibilidad probada; medición real pendiente |
-| OpenRouter sin Lovable | [Despliegue y validación](evidencias/04-despliegue.md) | Servidor probado; conexión real y publicación del backend pendientes de un secreto válido |
+| OpenRouter gratuito, sin Lovable | [Despliegue y validación](evidencias/04-despliegue.md) | Versiones Node y Cloudflare sin modelos de pago. Conexión real pendiente de un secreto válido |
 
 Fuentes del encargo: [módulo de IA](https://moodle.riwi.io/mod/page/view.php?id=7727), [entrega de maqueta](https://moodle.riwi.io/mod/assign/view.php?id=8364) y [entrega de uso responsable](https://moodle.riwi.io/mod/assign/view.php?id=8365).
 

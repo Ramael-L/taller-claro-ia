@@ -1,8 +1,8 @@
 import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
-import {validarCategoria} from './openrouter.mjs';
+import {validarCategoria,modelosGratis} from './openrouter.mjs';
 const key=process.env.OPENROUTER_API_KEY, model=process.env.OPENROUTER_MODEL;
-const enabled=Boolean(key && model && process.env.ENABLE_AI==='1');
+const enabled=Boolean(key && modelosGratis.includes(model) && process.env.ENABLE_AI==='1');
 const max=Math.max(1,Math.min(50,Math.trunc(Number(process.env.MAX_SOLICITUDES_IA))||20)); let usadas=0;
 const resources=new Map([
 ['/', ['index.html','text/html']],['/index.html',['index.html','text/html']],['/maqueta.html',['maqueta.html','text/html']],['/fuentes.html',['fuentes.html','text/html']],

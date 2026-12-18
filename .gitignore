@@ -3,3 +3,6 @@
 !.env.example
 node_modules/
 resultados-live.json
+.wrangler/
+.dev.vars
+.dev.vars.*
