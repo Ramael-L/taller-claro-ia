@@ -18,8 +18,8 @@ Abre http://127.0.0.1:3100. No requiere instalar paquetes. Usa los botones de ej
 | Semana 1 · Maqueta HTML/CSS y flujo | [Maqueta](docs/maqueta.html) y [flujo/prueba con pares](evidencias/01-maqueta.md) | Maqueta funcional; prueba con otro equipo pendiente |
 | Semana 2 · Privacidad, sesgo y alto impacto | [Decisiones y pruebas](evidencias/02-uso-responsable.md) | Reglas implementadas y verificables |
 | Semana 3 · Calidad, costo, privacidad y latencia | [Comparación](evidencias/03-modelos.md) y [matriz ejecutable](evaluar.mjs) | Comparación diseñada y sensibilidad probada; medición real pendiente |
-| OpenRouter gratuito, sin Lovable | [Despliegue y validación](evidencias/04-despliegue.md) | Versiones Node y Cloudflare sin modelos de pago. Conexión real pendiente de un secreto válido |
+| Lovable y OpenRouter | [Estado, evidencia y diagnóstico](evidencias/04-despliegue.md) | Vista previa privada con chat local verificado. Respuesta real de Gemma y publicación pública pendientes. |
 
-Fuentes del encargo: [módulo de IA](https://moodle.riwi.io/mod/page/view.php?id=7727), [entrega de maqueta](https://moodle.riwi.io/mod/assign/view.php?id=8364) y [entrega de uso responsable](https://moodle.riwi.io/mod/assign/view.php?id=8365).
+Fuente del encargo: [Entregable T2 · IA: tu asistente con IA](https://moodle.riwi.io/mod/assign/view.php?id=8364).
 
 Desarrollado con apoyo de IA. Las pruebas simuladas del adaptador no son evidencia de una respuesta real del proveedor.
