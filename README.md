@@ -20,6 +20,10 @@ Abre http://127.0.0.1:3100. No requiere instalar paquetes. Usa los botones de ej
 | Semana 3 · Calidad, costo, privacidad y latencia | [Comparación](evidencias/03-modelos.md) y [matriz ejecutable](evaluar.mjs) | Comparación diseñada y sensibilidad probada; medición real pendiente |
 | Lovable y OpenRouter | [Estado, evidencia y diagnóstico](evidencias/04-despliegue.md) | Vista previa privada con chat local verificado. Respuesta real de Gemma y publicación pública pendientes. |
 
+## Prueba de la conexión en Lovable
+
+Probé la conexión con la versión gratuita de Gemma en OpenRouter. Como no obtuve una respuesta del modelo, intenté ajustar la configuración en Lovable, pero se agotaron los créditos antes de que se aplicara el cambio. La versión entregada responde en modo local.
+
 Fuente del encargo: [Entregable T2 · IA: tu asistente con IA](https://moodle.riwi.io/mod/assign/view.php?id=8364).
 
 Desarrollado con apoyo de IA. Las pruebas simuladas del adaptador no son evidencia de una respuesta real del proveedor.
